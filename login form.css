@@ -1,0 +1,61 @@
+body{
+    background-image: url('https://www.readz.com/image/8359264.1620928269000/gradient-backgrounds.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    padding-top:200px;
+}
+section{
+    background-color: white;
+    display: flex;
+    padding: 10px;
+    border: 1px solid lightgray;
+    width: 515px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    box-shadow: 5px 5px 5px 5px rgb(65, 63, 60);
+}
+.photo > img{
+    width: 300px; 
+    margin-bottom: 50px;  
+
+}
+.photo a {
+    display: inline-block;
+    /* text-decoration: none; */
+    color: #000;
+    margin-left: 80px; 
+    padding-bottom: 30px;
+}
+
+  .first{
+    padding-top: 50px;
+    display: block;
+  }
+  .second{
+display: inline-block;
+  }
+  input{
+    display: block;
+    margin: 10px;
+  }
+.pic > img{
+    margin-top: 14px;
+  
+    width: 20px;
+    height: 20px;
+  }
+  #pic{
+  gap: 5px;
+    display: flex;
+  }
+.log{
+    background-color: rgb(79, 79, 218);
+    color: aliceblue;
+    cursor: pointer;
+    border: 1px solid black;
+    padding: 5px;
+    border-radius: 4px;
+}
+  
